@@ -38,5 +38,5 @@ The device watcher is the service responsible for discovering Bluetooth devices 
 Sometimes a Bluetooth device is positioned in the cage such that the cage is sending the necessary power, but the device is out of plane with the magnetic field or in the center of the cage where the magnetic field strength is at its weakest. To maximize power to the device, hold the device parallel to the floor next to the wires in the inside corner of the cage, which delivers maximum power to the device. For devices implanted in animals, gently secure the animal close to the cage wires to maximize power to the device. Alternatively, if in possession of a booster coil, place the animal in the center of a booster coil for 5-10 seconds to temporarily boost device power while powering the cage antenna at maximum power.
 
 ### Additional tips
-•	Always refer to the NeuroLux user manual for detailed cage antenna wiring diagrams and additional configuration information.
-•	If connectivity issues persist despite these troubleshooting steps, please contact NeuroLux customer support for further assistance (Support@NeuroLux.org).
+* Always refer to the NeuroLux user manual for detailed cage antenna wiring diagrams and additional configuration information.
+* If connectivity issues persist despite these troubleshooting steps, please contact NeuroLux customer support for further assistance (Support@NeuroLux.org).
